@@ -1,1 +1,12 @@
-
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.alaminussa_web.twa",
+      "sha256_cert_fingerprints": [
+        "FD:03:B5:48:43:A2:47:23:CE:BF:AC:BC:F5:6A:CE:B2:27:D0:AE:7A:C1:B3:D3:28:86:93:A0:05:2D:F7:C0:B8"
+      ]
+    }
+  }
+]
